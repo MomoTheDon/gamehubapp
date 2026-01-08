@@ -1,4 +1,4 @@
-import genres from "../data/genres";
+import genres from "../Data/genres";
 
 export interface Genre {
     id: number;

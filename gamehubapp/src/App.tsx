@@ -6,11 +6,12 @@ import { useState } from "react";
 import { Genre } from "./hooks/useGenres";
 import PlatformIconList from "./components/PlatformIconList";
 import PlatformSelector from "./components/PlatformSelector";
-import { Platform } from "./hooks/usePlatforms";
+import platform from "./hooks/usePlatforms";
 import SortSelector from "./components/SortSelector";
 import { Flex } from "@chakra-ui/react";
 import { Box } from "@chakra-ui/react";
 import GameHeading from "./components/GameHeading";
+import { Platform } from "./hooks/useGames";
 
 export interface GameQuery {
   genre: Genre | null;
